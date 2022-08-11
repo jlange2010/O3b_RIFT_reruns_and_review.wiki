@@ -25,11 +25,11 @@ on IUCCA: /home/hectorluis.iglesias/projects/o3b/GW191216/GW191216-manual-run-O3
 
 S200129a:
 
-n-eff - 3
-queue # = 15
-adapt-adapt enabled
-no-adapt-after-first disabled
-no-adapt-distance disabled
+* n-eff - 3
+* queue # = 15
+* adapt-adapt enabled
+* no-adapt-after-first disabled
+* no-adapt-distance disabled
 
 ### Concatenation code Review:
 cat-multi-ILE-extrinsic.py
