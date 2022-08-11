@@ -19,7 +19,7 @@ S191216a:
 
 on IUCCA: /home/hectorluis.iglesias/projects/o3b/GW191216/GW191216-manual-run-O3b-C01-cleaned-60Hz-Lmax4-fmin-20-extrinsic_fixed_GPUs
 
-## Review:
+## Review: (Reviewer Richard Udall)
 
 ### Run settings:
 
@@ -31,7 +31,7 @@ S200129a:
 * no-adapt-after-first disabled
 * no-adapt-distance disabled
 
-### Concatenation code Review: (Reviewer Richard Udall)
+### Concatenation code Review: 
 cat-multi-ILE-extrinsic.py
 
 Motivation: To decrease the convergence time of the, one can decrease the targeted effective samples required for convergence but increase the number of instances of running ILE at a giving parameter point. Then by concatenating all the extrinsic information from all the different instances of ILE for a giving point, one can acquire an equivalent effective sample limit as a standard RIFT run.
