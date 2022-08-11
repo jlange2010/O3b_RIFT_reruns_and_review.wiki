@@ -31,7 +31,7 @@ S200129a:
 * no-adapt-after-first disabled
 * no-adapt-distance disabled
 
-### Concatenation code Review:
+### Concatenation code Review: (Reviewer Richard Udall)
 cat-multi-ILE-extrinsic.py
 
 Motivation: To decrease the convergence time of the, one can decrease the targeted effective samples required for convergence but increase the number of instances of running ILE at a giving parameter point. Then by concatenating all the extrinsic information from all the different instances of ILE for a giving point, one can acquire an equivalent effective sample limit as a standard RIFT run.
