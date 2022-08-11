@@ -1,0 +1,40 @@
+# O3b RIFT Reruns and Review:
+
+## Reruns and location:
+S200129a: 
+
+1st half of grid on CIT at /home/jacob.lange/unixhome/Projects/O3b-analysis/S200129a/S200129a-O3b-rerun-for-lnL-tail-my-samples-queue-15-neff-3-fixed-GPU-venv-SEOBNRv4PHM-Lmax4-fmin-20-extrinsic-2-first-half
+
+2st half of grid on UWM at /home/jacob.lange/unixhome/Projects/O3b-analysis/S200129a/S200129a-O3b-rerun-for-lnL-tail-my-samples-queue-15-neff-3-fixed-GPU-venv-SEOBNRv4PHM-Lmax4-fmin-20-extrinsic-2-second-half
+
+S200208a: 
+
+on Cardiff: /home/jacob.lange/unixhome/Projects/O3b-analysis/S200208a/S200208a-O3b-rerun-for-lnL-tail-neff-10-queue-5-Lmax4-fmin-20-extrinsic
+
+S200224a:
+
+on Cardiff: /home/hectorluis.iglesias/projects/o3b/S200224a/S200224a-O3b-rerun-for-lnL-tail-Lmax4-fmin-20-extrinsic
+
+S191216a:
+
+on IUCCA: /home/hectorluis.iglesias/projects/o3b/GW191216/GW191216-manual-run-O3b-C01-cleaned-60Hz-Lmax4-fmin-20-extrinsic_fixed_GPUs
+
+## Review:
+
+### Run settings:
+
+S200129a:
+
+n-eff - 3
+queue # = 15
+adapt-adapt enabled
+no-adapt-after-first disabled
+no-adapt-distance disabled
+
+### Concatenation code Review:
+cat-multi-ILE-extrinsic.py
+Motivation: To decrease the convergence time of the, one can decrease the targeted effective samples required for convergence but increase the number of instances of running ILE at a giving parameter point. Then by concatenating all the extrinsic information from all the different instances of ILE for a giving point, one can acquire an equivalent effective sample limit as a standard RIFT run.
+
+Use: Loop through all the extrinsic xml files; cat all the different instances of a particular point into one xml file (so it's in the standard RIFT output for postprocessing by Asimov)
+
+
