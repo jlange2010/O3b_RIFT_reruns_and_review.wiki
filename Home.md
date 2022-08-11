@@ -3,21 +3,21 @@
 ## Reruns and location:
 S200129a: 
 
-1st half of grid on CIT at /home/jacob.lange/unixhome/Projects/O3b-analysis/S200129a/S200129a-O3b-rerun-for-lnL-tail-my-samples-queue-15-neff-3-fixed-GPU-venv-SEOBNRv4PHM-Lmax4-fmin-20-extrinsic-2-first-half
+1st half of grid on CIT at /home/jacob.lange/unixhome/Projects/O3b-analysis/S200129a/S200129a-O3b-rerun-for-lnL-tail-my-samples-queue-15-neff-3-fixed-GPU-venv-SEOBNRv4PHM-Lmax4-fmin-20-extrinsic-2-first-half - Running
 
-2st half of grid on UWM at /home/jacob.lange/unixhome/Projects/O3b-analysis/S200129a/S200129a-O3b-rerun-for-lnL-tail-my-samples-queue-15-neff-3-fixed-GPU-venv-SEOBNRv4PHM-Lmax4-fmin-20-extrinsic-2-second-half
+2st half of grid on UWM at /home/jacob.lange/unixhome/Projects/O3b-analysis/S200129a/S200129a-O3b-rerun-for-lnL-tail-my-samples-queue-15-neff-3-fixed-GPU-venv-SEOBNRv4PHM-Lmax4-fmin-20-extrinsic-2-second-half - Running
 
 S200208a: 
 
-on Cardiff: /home/jacob.lange/unixhome/Projects/O3b-analysis/S200208a/S200208a-O3b-rerun-for-lnL-tail-neff-10-queue-5-Lmax4-fmin-20-extrinsic
+on Cardiff: /home/jacob.lange/unixhome/Projects/O3b-analysis/S200208a/S200208a-O3b-rerun-for-lnL-tail-neff-10-queue-5-Lmax4-fmin-20-extrinsic - Running
 
 S200224a:
 
-on Cardiff: /home/hectorluis.iglesias/projects/o3b/S200224a/S200224a-O3b-rerun-for-lnL-tail-Lmax4-fmin-20-extrinsic
+on Cardiff: /home/hectorluis.iglesias/projects/o3b/S200224a/S200224a-O3b-rerun-for-lnL-tail-Lmax4-fmin-20-extrinsic - Done
 
 S191216a:
 
-on IUCCA: /home/hectorluis.iglesias/projects/o3b/GW191216/GW191216-manual-run-O3b-C01-cleaned-60Hz-Lmax4-fmin-20-extrinsic_fixed_GPUs
+on IUCCA: /home/hectorluis.iglesias/projects/o3b/GW191216/GW191216-manual-run-O3b-C01-cleaned-60Hz-Lmax4-fmin-20-extrinsic_fixed_GPUs -Running
 
 ## Review: (Reviewer Richard Udall)
 
