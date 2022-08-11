@@ -39,3 +39,5 @@ Motivation: To decrease the convergence time of the, one can decrease the target
 Use: Loop through all the extrinsic xml files; cat all the different instances of a particular point into one xml file (so it's in the standard RIFT output for postprocessing by Asimov)
 
 
+### Other action items:
+* from DW: Potentially want to rerun other events for more samples reweighting procedure; waiting for DW for list of events needed
