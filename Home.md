@@ -1,4 +1,4 @@
-# O3b RIFT Reruns and Review:
+# O3b RIFT Reruns and Review: https://git.ligo.org/pe/O3
 
 ## Reruns and location:
 S200129a: 
