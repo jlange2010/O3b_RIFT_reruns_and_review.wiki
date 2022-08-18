@@ -33,8 +33,8 @@ S200129a:
 
 ### Concatenation code Review: 
 /home/jacob.lange/unixhome/Projects/O3b-analysis/cat-multi-ILE-extrinsic.py:
-`for i in `ls CME*.xml.gz | sed s/-[0-9].xml_0_.xml.gz//g | sort | uniq `; do ligolw_add ${i}-*.xml.gz  --output=${i}_merged.x\
-ml.gz ; done`
+`"for i in `ls CME*.xml.gz | sed s/-[0-9].xml_0_.xml.gz//g | sort | uniq `; do ligolw_add ${i}-*.xml.gz  --output=${i}_merged.x\
+ml.gz ; done"`
 
 Motivation: To decrease the convergence time of the, one can decrease the targeted effective samples required for convergence but increase the number of instances of running ILE at a giving parameter point. Then by concatenating all the extrinsic information from all the different instances of ILE for a giving point, one can acquire an equivalent effective sample limit as a standard RIFT run.
 
