@@ -41,3 +41,7 @@ Use: Loop through all the extrinsic xml files; cat all the different instances o
 
 ### Other action items:
 * from DW: Potentially want to rerun other events for more samples reweighting procedure; waiting for DW for list of events needed
+* Jake to give Daniel a list of the events being rerun and their current status
+* Daniel to cross-reference said list with the list of events needing more extrinsic samples, provide list of events needing more samples which aren't already getting attention if applicable
+* Jake to look into whether it's possible to use the O4 RIFT code either as a cross-check or indeed for the samples themselves with appropriate consultation with review team
+* Jake to ensure review team aware of new config files & manual steps for these events
