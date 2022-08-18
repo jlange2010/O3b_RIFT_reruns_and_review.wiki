@@ -47,3 +47,9 @@ Use: Loop through all the extrinsic xml files; cat all the different instances o
 * Daniel to cross-reference said list with the list of events needing more extrinsic samples, provide list of events needing more samples which aren't already getting attention if applicable
 * Jake to look into whether it's possible to use the O4 RIFT code either as a cross-check or indeed for the samples themselves with appropriate consultation with review team
 * Jake to ensure review team aware of new config files & manual steps for these events
+
+Action Items 2022/0818:
+* Review script to merge different instances of intrinsic point
+* Jake: upload run settings to each event repo
+* Daniel: Find out if any other events need extra samples for the reweighting procedure
+* Jake: Email Kate about running some of the events with O4 RIFT configuration
