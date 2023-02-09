@@ -19,7 +19,7 @@ S191216a:
 
 on IUCCA: /home/hectorluis.iglesias/projects/o3b/GW191216/GW191216-manual-run-O3b-C01-cleaned-60Hz-Lmax4-fmin-20-extrinsic_fixed_GPUs -Running
 
-## Review: (Reviewer Richard Udall)
+## Review:
 
 ### Run settings:
 
